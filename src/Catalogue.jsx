@@ -33,9 +33,15 @@ export default function Catalogue() {
       const search = materiels.filter((items)=>{
         return items.nom === value 
       })
+      if(search.length == 0){
+        return <p>noting has found</p>
+      }
       console.log(search)
       setmateriels(search)
   }
+
+
+
 
 
   console.log(materiels)
