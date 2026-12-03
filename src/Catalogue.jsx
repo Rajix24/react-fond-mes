@@ -34,7 +34,7 @@ export default function Catalogue() {
         return items.nom === value 
       })
       if(search.length == 0){
-        return <p>noting has found</p>
+         <p>noting has found</p>
       }
       console.log(search)
       setmateriels(search)
